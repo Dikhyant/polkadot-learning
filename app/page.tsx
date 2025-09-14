@@ -14,6 +14,7 @@ import { Eye, Github, Triangle } from "lucide-react";
 import Image from "next/image";
 import { GithubStars } from "@/components/github-stars";
 import { CopyButton } from "@/components/ui/copy-button";
+import Polka from "@/components/polka";
 
 export default async function Home() {
   const repoUrl = "https://github.com/niklasp/polkadot-nextjs-starter";
@@ -22,9 +23,12 @@ export default async function Home() {
   const clonePapi = `git clone --branch papi ${repoUrl}.git && cd polkadot-nextjs-starter`;
   const cloneTypink = `git clone --branch typink ${repoUrl}.git && cd polkadot-nextjs-starter`;
 
+  
+
   return (
     <main className="flex min-h-screen p-6 sm:p-8 pb-20 flex-col gap-[32px] row-start-2 items-center relative">
       <GithubStars />
+      <Polka />
       <h1
         className={cn(
           "text-5xl lg:text-6xl font-light pt-30",
