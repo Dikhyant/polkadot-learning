@@ -21,18 +21,8 @@ export default function RootLayout({
         className={`${fontSans.variable} ${fontMono.variable} font-[family-name:var(--font-sans)] antialiased dark relative`}
       >
         <div className="relative z-10 overflow-hidden pb-48">
-          <div className="absolute inset-0 h-[200vh] overflow-hidden">
-            <Aurora
-              colorStops={["#7916F3", "#7916F3", "#7916F3", "#000000"]}
-              blend={5.0}
-              amplitude={1.0}
-              speed={0.5}
-            />
-          </div>
           {children}
         </div>
-        <Footer />
-        <Analytics />
       </body>
     </html>
   );
